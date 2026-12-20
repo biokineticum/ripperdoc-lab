@@ -27,6 +27,10 @@ The point is not to buy the future. The point is to **understand it, build it, a
 - Marketing pages, hype and unverified claims. Every link here should be **checked**, and every hardware spec should come from the project's own page or repo.
 - Medical claims. Nothing in this repo is medical advice, and none of the listed projects is endorsed as a medical device.
 
+## Active in-house builds
+
+- **[DIY optical HR + SpO₂ watch](projects/diy-optical-hr-spo2-watch/README.md)** — XIAO ESP32-C3 + MAX30102 wrist build streaming raw Red/IR PPG over BLE/USB; cited repos, pinout, ~170 PLN single-store BOM and v0.1 → v1.0 roadmap.
+
 ## Category index
 
 | Category | Focus | Projects |
@@ -65,6 +69,8 @@ Difficulty ratings are **editorial estimates**, not statements from the original
 ripperdoc-lab/
 ├── README.md
 ├── LICENSE
+├── projects/
+│   └── diy-optical-hr-spo2-watch/README.md
 ├── templates/
 │   └── project-entry.md
 └── categories/
