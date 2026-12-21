@@ -39,6 +39,13 @@ Wearable terminals you build yourself: Fallout-style Pip-Boys on Raspberry Pi, a
 - **Build notes:** Install PlatformIO and **git-lfs**, clone with `--recurse-submodules`, copy `include/config.h.example` to `include/config.h`, then `pio run -t upload`. Docs: [open-smartwatch.github.io](https://open-smartwatch.github.io/). `master` is stable, `develop` is beta.
 - **License:** GPL-3.0 · **Last push:** 2026-09-27 · **Difficulty:** Intermediate.
 
+## 6. ZSWatch — [ZSWatch/ZSWatch](https://github.com/ZSWatch/ZSWatch)
+
+- **Hardware:** **nRF5340** BLE SoC (u-blox NORA-B10, 128 MHz dual-core, 512 KB RAM, 1 MB Flash), 240 × 240 round IPS TFT LCD with capacitive touch, Bosch BMI270 IMU, Bosch BMP581 pressure sensor, ST LIS2MDLTR magnetometer, Macronix MX25U51245GZ4I00 64 MB external flash, Broadcom APDS-9306-065 light sensor, Micro Crystal RV-8263-C8 RTC, Knowles SPK0641HT4H-1 I2S microphone, and Nordic nPM1300 PMIC.
+- **What it does:** An open-source smartwatch built from scratch (both hardware and software) on **Zephyr RTOS**, with custom KiCad PCBs ([Watch-HW](https://github.com/ZSWatch/Watch-HW), [Watch-DevKit-HW](https://github.com/ZSWatch/Watch-DevKit-HW)), 3D-printable/CNC enclosures, and an optional WatchDK development kit ($99) using the same nRF5340 and sensors.
+- **Build notes:** Full toolchain, flashing, app development, and PCB documentation live at [zswatch.dev](https://zswatch.dev/). An HR & audio Extension PCB is under active development (WIP). Verified 2026-12-21.
+- **License:** GPL-3.0 · **Last push:** 2026-11-26 · **Difficulty:** Advanced (custom SMD KiCad PCB and Zephyr RTOS toolchain; Intermediate if starting from WatchDK).
+
 ## On the radar
 
 - [InfiniTimeOrg/InfiniTime](https://github.com/InfiniTimeOrg/InfiniTime) — "Firmware for Pinetime smartwatch written in C++ and based on FreeRTOS" (GPL-3.0, last push 2026-11-24). Not studied in detail yet.

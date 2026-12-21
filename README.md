@@ -35,10 +35,10 @@ The point is not to buy the future. The point is to **understand it, build it, a
 
 | Category | Focus | Projects |
 | --- | --- | :---: |
-| [Wrist computers & Pip-Boy builds](categories/wrist-computers-pipboy.md) | Pip-Boy builds, open smartwatches, wrist terminals | 5 |
+| [Wrist computers & Pip-Boy builds](categories/wrist-computers-pipboy.md) | Pip-Boy builds, open smartwatches, wrist terminals | 6 |
 | [DIY health & biometrics](categories/diy-health-biometrics.md) | ECG / PPG / SpO₂ / HRV / IMU monitors, open biometric boards | 5 |
-| [Exoskeletons & augmentation](categories/exoskeletons-augmentation.md) | Open exoskeletons, powered legs and prosthetic hands | 5 |
-| [EEG, EMG & BCI neurotech](categories/eeg-bci-neurotech.md) | Open biopotential boards, EEG / EMG rigs, BCI software | 5 |
+| [Exoskeletons & augmentation](categories/exoskeletons-augmentation.md) | Open exoskeletons, powered legs and prosthetic hands | 6 |
+| [EEG, EMG & BCI neurotech](categories/eeg-bci-neurotech.md) | Open biopotential boards, EEG / EMG rigs, BCI software | 6 |
 | [Sensory, haptics & biohacking](categories/sensory-haptics-biohacking.md) | Haptic compass belts, distance senses, DIY haptic platforms | 5 |
 
 Each category also has a short **"On the radar"** section with extra verified pointers that are not counted in the table above.

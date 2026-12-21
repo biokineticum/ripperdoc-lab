@@ -39,6 +39,13 @@ Open-source powered exoskeletons, prosthetic hands and robotic legs: actuators, 
 - **Build notes:** Install the Moddable SDK with the ESP32 setup, clone the repo, connect the device with a micro-USB cable and install with `mcconfig`.
 - **License:** none declared · **Last push:** 2023-01-31 · **Difficulty:** Intermediate–Advanced.
 
+## 6. TAKTO ONE — [molanocortes/takto-one](https://github.com/molanocortes/takto-one)
+
+- **Hardware:** **Teensy 4.1** controller, 12 × **AS5600** magnetic joint encoders (3 per long finger: MCP abduction/flexion, PIP flexion), 2 × **BNO085** IMUs (hand and forearm), **MyoWare 2.0** EMG input, two custom KiCad PCBs, 71 3D-printed parts (PETG/PLA), and **Dynamixel XC330** servos over Dynamixel Protocol 2.0 via a 74HC241 half-duplex interface (ten forearm spool bays).
+- **What it does:** A tendon-driven open-source hand exoskeleton that reads twelve finger joints and drives fingers through elastic tendons without needing a PC, paired with a browser 3D live twin and operator console ([takto.one](https://takto.one)) plus phone/AR prototypes.
+- **Build notes:** Buildable in two configurations from the same repo: sensing-only **TAKTO Lite** (EUR 164.48 priced parts) or actuated **TAKTO ONE** (EUR 1,222.25 for 8 servos, plus USD 170.73 for both PCBs via JLCPCB). Prototype status as documented: all 12 encoders and 4 long-finger tendon drives are built; two servos are fitted and tested; force rendering and thumb assembly are not yet completed. Verified 2026-12-21.
+- **License:** Apache-2.0 (software) / CERN-OHL-S-2.0 (hardware) / CC-BY-4.0 (docs) · **Last push:** 2026-10-21 · **Difficulty:** Advanced (multi-part mechanical assembly, custom PCBs, tendon routing).
+
 ## On the radar
 
 - [Open Bionics on GitHub](https://github.com/Open-Bionics) — repositories for the Ada and Brunel robotic hands, such as [Brunel](https://github.com/Open-Bionics/Brunel) ("Design files relating to the Brunel Robotic Hand"), [Almond_PCB](https://github.com/Open-Bionics/Almond_PCB) and [MyoLink](https://github.com/Open-Bionics/MyoLink) ("An open source API for communicating with Open Bionics MyoPods, Hero RGD & Hero PRO"). Most hardware repos date from 2016–2018, so treat them as legacy reference designs.

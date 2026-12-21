@@ -39,6 +39,13 @@ Open biopotential hardware and software for reading signals from the brain, musc
 - **Build notes:** The README references rev C boards and a rev C2 housing as of Nov 2026, with an illustrated assembly guide; record with `host/neurband_ble.py`, then train / analyse with the `analysis` module. Early-stage personal project — expect to read the docs closely.
 - **License:** none declared · **Last push:** 2026-12-01 · **Difficulty:** Advanced (flex PCB electrodes, SMD).
 
+## 6. Meower (16-Channel WiFi EEG/BCI) — [nikki-uwu/Meower](https://github.com/nikki-uwu/Meower)
+
+- **Hardware:** **ESP32-C3** (RISC-V, 160 MHz, 2.4 GHz WiFi) paired with **2× TI ADS1299** (24-bit, 8 channels each) in daisy-chain mode with synchronized master clock/reference, yielding **16 differential channels** at 250–4000 Hz (hardware PGA gain 1–24×). Draws ~400 mW at 250 Hz / ~470 mW at 4 kHz (8–10+ hours on a 1100 mAh LiPo).
+- **What it does:** A wireless 16-channel biosignal acquisition board (EEG, ECG, EMG) that streams real-time 24-bit data over WiFi UDP with on-board DSP filtering (DC removal, mains notch, EQ) and includes manufacturing-ready PCB files plus active-electrode designs and test notes in `hardware/`.
+- **Build notes:** Firmware builds with PlatformIO (`firmware/`). Configure WiFi via AP mode or USB serial (115200 baud). **Safety:** battery power only (never use USB-connected on the body), and note the author's README warning to double-check PCB order files (and leave `RB7` unpopulated). Verified 2026-12-21.
+- **License:** Apache-2.0 · **Last push:** 2026-09-11 · **Difficulty:** Advanced (fine-pitch dual ADS1299 PCB assembly and analog safety discipline).
+
 ## On the radar
 
 - [brainflow-dev/brainflow](https://github.com/brainflow-dev/brainflow) — "a library intended to obtain, parse and analyze EEG, EMG, ECG and other kinds of data from biosensors", with a uniform API across boards and MIT-licensed (last push 2026-12-10). The software glue behind many open neurotech setups.
